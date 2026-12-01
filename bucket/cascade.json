@@ -1,12 +1,12 @@
 {
-    "version": "0.1.143",
+    "version": "0.1.144",
     "description": "Cross-platform cloud storage filesystem client",
     "homepage": "https://github.com/Mearman/cascade",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Mearman/cascade/releases/download/cascade-v0.1.143/cascade-x86_64-windows.zip",
-            "hash": "ffc169bd8ab1e50d9a3662039e918c52be34cd69c88ae02a13f1d7b504b868dd"
+            "url": "https://github.com/Mearman/cascade/releases/download/cascade-v0.1.144/cascade-x86_64-windows.zip",
+            "hash": "fdae05a3b867a98beba590dfde516ac4a4309aa039e8549d82f548f5e3620edc"
         }
     },
     "bin": "cascade.exe",
