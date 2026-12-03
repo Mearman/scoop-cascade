@@ -1,12 +1,12 @@
 {
-    "version": "0.1.148",
+    "version": "0.1.149",
     "description": "Cross-platform cloud storage filesystem client",
     "homepage": "https://github.com/ExaDev/cascade",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.148/cascade-x86_64-windows.zip",
-            "hash": "82fc9ffc681292591108fc0048ba948c79784bf7e43a8228d097c48c615c588a"
+            "url": "https://github.com/ExaDev/cascade/releases/download/cascade-v0.1.149/cascade-x86_64-windows.zip",
+            "hash": "5de98a8d0a33adca1da2d748e1b35314793e543aa179d17bc0f5d7ffd5e3110a"
         }
     },
     "bin": "cascade.exe",
